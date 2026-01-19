@@ -1,0 +1,100 @@
+[
+  {
+    "id": 1,
+    "title": "IMG",
+    "category": "城市",
+    "image": "/uploads/IMG_8722.JPG",
+    "width": 379,
+    "height": 284,
+    "story": "这是一张精美的人像摄影作品。通过精心的构图和光线控制，摄影师捕捉到了这个令人难忘的瞬间。",
+    "exif": {
+      "iso": 6400,
+      "aperture": "f/4.0",
+      "shutter": "1/500"
+    }
+  },
+  {
+    "id": 2,
+    "title": "IMG",
+    "category": "人像",
+    "image": "/uploads/IMG_8638.JPG",
+    "width": 444,
+    "height": 333,
+    "story": "这是一张精美的人像摄影作品。通过精心的构图和光线控制，摄影师捕捉到了这个令人难忘的瞬间。",
+    "exif": {
+      "iso": 6400,
+      "aperture": "f/4.5",
+      "shutter": "1/100"
+    }
+  },
+  {
+    "id": 3,
+    "title": "IMG 8502的副本",
+    "category": "人像",
+    "image": "/uploads/IMG_8502的副本.JPG",
+    "width": 389,
+    "height": 292,
+    "story": "这是一张精美的人像摄影作品。通过精心的构图和光线控制，摄影师捕捉到了这个令人难忘的瞬间。",
+    "exif": {
+      "iso": 100,
+      "aperture": "f/4.0",
+      "shutter": "1/320"
+    }
+  },
+  {
+    "id": 4,
+    "title": "DSC",
+    "category": "纪实",
+    "image": "/uploads/DSC01436.jpg",
+    "width": 242,
+    "height": 181,
+    "story": "这是一张精美的人像摄影作品。通过精心的构图和光线控制，摄影师捕捉到了这个令人难忘的瞬间。",
+    "exif": {
+      "iso": 100,
+      "aperture": "f/4.0",
+      "shutter": "1/320"
+    }
+  },
+  {
+    "id": 5,
+    "title": "DSC",
+    "category": "纪实",
+    "image": "/uploads/DSC01412.JPG",
+    "width": 221,
+    "height": 166,
+    "story": "这是一张精美的人像摄影作品。通过精心的构图和光线控制，摄影师捕捉到了这个令人难忘的瞬间。",
+    "exif": {
+      "iso": 100,
+      "aperture": "f/4.0",
+      "shutter": "1/500"
+    }
+  },
+  {
+    "id": 6,
+    "title": "DSC",
+    "category": "纪实",
+    "image": "/uploads/DSC01411.jpg",
+    "width": 155,
+    "height": 117,
+    "story": "这是一张精美的人像摄影作品。通过精心的构图和光线控制，摄影师捕捉到了这个令人难忘的瞬间。",
+    "exif": {
+      "iso": 100,
+      "aperture": "f/4.0",
+      "shutter": "1/500"
+    }
+  },
+  {
+    "id": 7,
+    "title": "DSC",
+    "category": "城市",
+    "image": "/uploads/DSC01357.jpg",
+    "width": 186,
+    "height": 140,
+    "story": "这是一张精美的人像摄影作品。通过精心的构图和光线控制，摄影师捕捉到了这个令人难忘的瞬间。",
+    "exif": {
+      "iso": 100,
+      "aperture": "f/4.0",
+      "shutter": "1/500"
+    }
+  }
+]
